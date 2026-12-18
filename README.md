@@ -1,11 +1,11 @@
 <div align="center">
 
 <a href="https://pabloviniegra.dev/">
-  <img src="assets/hero.svg" width="100%" alt="Pablo Viniegra · ingeniero de software full stack" />
+  <img src="assets/hero.svg" width="100%" alt="Pablo Viniegra, ingeniero de software full stack. Una terminal resume su trabajo: full stack en Minsait (Indra) para BBVA, 35 % menos tiempo de carga en 4 apps, 3 apps migradas de Vue 2 a Vue 3, integraciones con AENA y más de 15 aerolíneas, y cobertura de tests del 12 % al 65 %." />
 </a>
 
 <p>
-  <a href="https://pabloviniegra.dev/">Portfolio y casos de estudio</a> ·
+  <a href="https://pabloviniegra.dev/"><strong>Portfolio y casos de estudio</strong></a> ·
   <a href="https://www.linkedin.com/in/pablo-viniegra-picazo/">LinkedIn</a> ·
   <a href="https://pabloviniegra.dev/CV/CV_2026.pdf">CV</a> ·
   <a href="mailto:pablovpmadrid@gmail.com">Escríbeme</a>
@@ -13,24 +13,30 @@
 
 </div>
 
-Hago aplicaciones web, modernizo las que ya existen y trabajo con agentes dentro del repositorio. A veces todo eso significa averiguar por qué un componente se ha renderizado otra vez.
-
-Trabajo en **Minsait (Indra) para BBVA** con Vue.js, React y Python. Por aquí encontrarás proyectos personales, herramientas de terminal y alguna excusa para abrir otro repositorio.
-
-<div align="center">
-  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="260" alt="Meme de programación recuperado del README original" />
-  <br />
-  <sub><em>Cuando el bug desaparece al poner un console.log.</em></sub>
-</div>
+<table>
+  <tr>
+    <td width="62%" valign="middle">
+      <p>Hago aplicaciones web, modernizo las que ya existen y trabajo con agentes dentro del repositorio. A veces todo eso significa averiguar por qué un componente se ha renderizado otra vez.</p>
+      <p>Trabajo en <strong>Minsait (Indra) para BBVA</strong> con Vue.js, React y Python. Por aquí encontrarás proyectos personales, herramientas de terminal y alguna excusa para abrir otro repositorio.</p>
+    </td>
+    <td width="38%" align="center" valign="middle">
+      <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="240" alt="Gato con un pañuelo al cuello tecleando a toda velocidad en un portátil" />
+      <br />
+      <sub><em>Cuando el bug desaparece al poner un console.log.</em></sub>
+    </td>
+  </tr>
+</table>
 
 ## Mi relación con el código heredado es seria
 
 En el trabajo me toca mejorar aplicaciones que la gente ya está usando. El botón tiene que seguir funcionando mientras cambiamos lo que hay debajo.
 
-- Reduje un 35 % los tiempos de carga en 4 aplicaciones internas de BBVA con más de 10.000 usuarios diarios.
-- Migré 3 aplicaciones críticas de Vue 2 a Vue 3 y llevé la cobertura de tests en código heredado del 12 % al 65 %. Donde antes había fe.
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/metrics-mobile.svg" />
+  <img src="assets/metrics.svg" width="100%" alt="35 % menos tiempo de carga en 4 apps internas de BBVA con más de 10.000 usuarios al día. Cobertura de tests en código heredado del 12 % al 65 %. 3 apps críticas migradas de Vue 2 a Vue 3. Más de 15 aerolíneas y AENA integradas en Imagar." />
+</picture>
+
 - Optimizo la carga de datos y el renderizado. Que React pueda volver a renderizar no significa que deba hacerlo.
-- Preparo flujos de trabajo con agentes para que el equipo pueda usarlos desde el repositorio.
 - Antes, en **Imagar**, desarrollé integraciones para AENA y más de 15 aerolíneas, además de automatizaciones con Azure y Power Platform.
 
 ## El «ya que estamos» hecho repositorio
@@ -90,6 +96,8 @@ En BBVA he implantado un flujo agéntico compartido por el equipo, aplicado a mi
 
 > El agente propone. Los tests y la revisión tienen algo que decir.
 
+<img src="assets/agent-flow.svg" width="100%" alt="Flujo en cinco pasos: tú pides el cambio, el agente propone el código, los tests dicen si funciona, una persona revisa y decide, y el cambio entra en main. Si los tests fallan, el agente lo intenta otra vez." />
+
 Algunas Agent Skills que he publicado:
 
 | Skill | Para qué |
@@ -117,10 +125,6 @@ Para lo que se ve y lo que responde detrás:
 También trabajo con SQL Server, MySQL, MongoDB, Redis, Azure y Google Cloud. Git para dejar constancia de todo lo anterior.
 
 Certificaciones: Google Cloud Digital Leader (2025) y Microsoft Power Platform Developer Associate (2024).
-
-## Actividad en GitHub
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PabloViniegra&bg_color=1a1410&color=d98a3d&line=d98a3d&point=f5c46b&area=true&area_color=d98a3d&hide_border=true&radius=20" width="100%" alt="Gráfico de contribuciones de Pablo Viniegra en el último año" />
 
 ## ¿Hablamos?
 
